@@ -16,7 +16,7 @@ const Navbar = ({ onMenuClick }) => {
           <Menu size={20} />
         </button>
         <span className='font-bold text-2xl tracking-tight'>
-          Admin<span className='text-red-500'>Aprt</span>
+          Mandere<span className='text-red-500'>Rentals</span>
         </span>
       </div>
 
